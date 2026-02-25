@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Szines Blog</title>
+<link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+<h1>Szines Blog</h1>
+ 
+<form id="bejegyzes-form">
+  <!-- 1 -->
+  <label for="title">Cim:</label>
+  <input type="text" id="title" name="title" placeholder="bejegyzes cime" required />
+  <!-- 2 -->
+  <label for="content">tartalom (ket ujsor = uj bekezdes):</label>
+  <textarea id="content" name="content" rows="6" placeholder="ide ird a tartalmat" required></textarea>
+  <!-- 3 -->
+  <label for="color">szovegszin (hex kod, pl. #ff0000):</label>
+  <input type="text" id="color" name="color" placeholder="#ffffff" required />
+  <!-- 4 -->
+  <button type="submit">bejegyzes hozzaadasa</button>
+</form>
+ 
+    <main></main>
+ 
+    <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
